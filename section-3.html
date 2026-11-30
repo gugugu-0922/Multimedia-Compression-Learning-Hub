@@ -1,1 +1,210 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 3 章｜章節名稱待填｜多媒體學習站</title><link rel="stylesheet" href="style.css"></head><body><header><p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p><h1>第 3 章｜章節名稱待填</h1><nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav></header><main><section class="notice">這是填寫提示，請以自己的內容取代，並刪除未使用的提示。每頁需各自完成所有要求。</section><section><h2>章節主題與負責人</h2><p>章節名稱：待填｜姓名：待填｜學號：待填</p><h2>核心概念</h2><p>待填：用自己的話說明技術原理、重要概念及適用情境。</p><h2>自製概念圖</h2><p>待填：插入自製圖與圖說，註明使用的素材來源。例：&lt;img src="images/diagram.png" alt="圖的文字說明"&gt;</p><h2>比較或結構化摘要</h2><table><tr><th>比較項目</th><th>方法 A</th><th>方法 B</th></tr><tr><td>待填</td><td>待填</td><td>待填</td></tr></table><p>表格資料來源：待填。</p><h2>實際應用</h2><ol><li>案例一：待填；來源與支持的主張：待填。</li><li>案例二：待填；來源與支持的主張：待填。</li></ol></section><section><h2>延伸閱讀：至少五項附註資源</h2><p>每項須附完整標題、作者／組織、類型、年份（如有）、有效 DOI／網址、支持概念和閱讀理由。至少一項須為權威技術資料。</p><ol><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li></ol></section><section><h2>與其他章節的關係</h2><ul><li><a href="section-1.html">第 1 章</a>：待填兩者之間的具體概念關係。</li><li><a href="section-2.html">第 2 章</a>：待填兩者之間的具體概念關係。</li></ul><h2>學習反思</h2><p>待填：約 100–150 字；包含主要心得、一項限制或常見誤解、以及一項已查證的主張及其來源。</p><h2>AI and Source Use</h2><p>待填：使用的 AI 工具與用途；若未使用也請註明，並說明如何查證資料。</p></section></main><footer>期末專題學習網站範本 · 請以各組內容取代所有提示文字</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Section 3 | Video Compression Technologies | Multimedia Learning Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
+    <h1>Section 3 | Video Compression Technologies</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="requirements.html">Requirements</a>
+      <a href="github-guide.html">GitHub Guide</a>
+      <a href="resources.html">Resource Library</a>
+      <a href="contributions.html">Contributions</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Section Topic &amp; Author</h2>
+      <p>Section Title: Section 3 – Video Compression Technologies | Name: 曾鈺凱 | Student ID: 1140314</p>
+
+      <h2>Core Concepts</h2>
+      <p>
+        Uncompressed digital video consists of dozens of consecutive frames per second, generating massive data volumes. Video compression reduces file size while preserving acceptable visual quality at a target <strong>bitrate</strong> (measured in bits per second, bps) by eliminating both <strong>spatial redundancy</strong> within individual frames and <strong>temporal redundancy</strong> across consecutive frames.
+      </p>
+      <p>
+        To remove temporal redundancy, encoders use <strong>inter-frame prediction</strong> rather than repeatedly storing static backgrounds. This process involves two core steps: first, <strong>motion estimation</strong> partitions the current frame into blocks (such as Macroblocks or Coding Tree Units) and searches nearby reference frames for the best-matching region to compute a <strong>motion vector</strong>; second, <strong>motion compensation</strong> subtracts the predicted block from the actual block so only the small difference (<strong>residual</strong>) is transformed, quantized, and entropy-coded.
+      </p>
+      <p>
+        Within a <strong>Group of Pictures (GOP)</strong>, video frames are organized into three primary <strong>picture types</strong>:
+      </p>
+      <ul>
+        <li><strong>I-frame (Intra-coded frame):</strong> Encoded independently using only spatial prediction within the same frame. I-frames require the highest bitrate but enable random seeking and error recovery.</li>
+        <li><strong>P-frame (Predictive-coded frame):</strong> Predicted from an earlier I-frame or P-frame via forward motion compensation, storing only motion vectors and residuals.</li>
+        <li><strong>B-frame (Bi-directional predictive frame):</strong> Predicted using both past and future reference frames, achieving the highest compression efficiency at the cost of added encoding and decoding latency.</li>
+      </ul>
+
+      <h2>Student-Created Concept Diagram</h2>
+      <figure>
+        <svg viewBox="0 0 760 270" width="100%" style="max-width: 760px; height: auto; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc;" role="img" aria-label="GOP inter-frame prediction and motion compensation diagram">
+          <defs>
+            <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+            </marker>
+            <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+            </marker>
+          </defs>
+
+          <!-- Diagram Title -->
+          <text x="380" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">GOP (Group of Pictures) Inter-Frame Prediction Architecture</text>
+
+          <!-- I-frame 1 -->
+          <rect x="45" y="105" width="90" height="80" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+          <text x="90" y="142" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1d4ed8">I-Frame</text>
+          <text x="90" y="164" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Intra-coded</text>
+
+          <!-- B-frame 1 -->
+          <rect x="195" y="115" width="80" height="70" rx="6" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+          <text x="235" y="148" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#047857">B-Frame</text>
+          <text x="235" y="168" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Bi-directional</text>
+
+          <!-- P-frame -->
+          <rect x="335" y="105" width="90" height="80" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="380" y="142" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#b45309">P-Frame</text>
+          <text x="380" y="164" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Forward Pred.</text>
+
+          <!-- B-frame 2 -->
+          <rect x="485" y="115" width="80" height="70" rx="6" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+          <text x="525" y="148" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#047857">B-Frame</text>
+          <text x="525" y="168" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Bi-directional</text>
+
+          <!-- I-frame 2 -->
+          <rect x="625" y="105" width="90" height="80" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+          <text x="670" y="142" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1d4ed8">I-Frame</text>
+          <text x="670" y="164" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Next GOP</text>
+
+          <!-- Prediction Arrows -->
+          <path d="M 90 100 Q 235 45 375 100" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+          <text x="235" y="62" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d4ed8">Forward Prediction (Motion Vectors + Residuals)</text>
+
+          <path d="M 135 150 L 190 150" fill="none" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrow-green)"/>
+          <path d="M 335 150 L 280 150" fill="none" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrow-green)"/>
+
+          <path d="M 425 150 L 480 150" fill="none" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrow-green)"/>
+          <path d="M 625 150 L 570 150" fill="none" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrow-green)"/>
+
+          <!-- Timeline -->
+          <line x1="45" y1="220" x2="715" y2="220" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+          <text x="380" y="242" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Display Order: Bitrate Requirement I-Frame &gt; P-Frame &gt; B-Frame</text>
+        </svg>
+        <figcaption>Figure 1: Inter-frame prediction reference structure across I-, P-, and B-frames within a GOP. Original diagram created by the author in SVG, adapted from conceptual frameworks in the ITU-T H.264/AVC standard.</figcaption>
+      </figure>
+
+      <h2>Comparison &amp; Structured Summary</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Comparison Criterion</th>
+            <th>H.264 / AVC</th>
+            <th>H.265 / HEVC</th>
+            <th>AV1</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Standard Body &amp; Release Year</strong></td>
+            <td>ITU-T / ISO MPEG (2003)</td>
+            <td>ITU-T / ISO MPEG (2013)</td>
+            <td>Alliance for Open Media (2018)</td>
+          </tr>
+          <tr>
+            <td><strong>Maximum Partition Size</strong></td>
+            <td>Macroblock (up to 16×16 pixels)</td>
+            <td>Coding Tree Unit / CTU (up to 64×64 pixels)</td>
+            <td>Superblock (up to 128×128 pixels)</td>
+          </tr>
+          <tr>
+            <td><strong>Compression Efficiency (Equal Quality)</strong></td>
+            <td>Baseline reference</td>
+            <td>~40%–50% bitrate savings over H.264</td>
+            <td>~20%–30% additional bitrate savings over H.265</td>
+          </tr>
+          <tr>
+            <td><strong>Computational Load &amp; Hardware</strong></td>
+            <td>Low complexity; universal hardware decoding</td>
+            <td>Moderate-high complexity; widespread modern SoC support</td>
+            <td>Very high encoding complexity; growing hardware decoder adoption</td>
+          </tr>
+          <tr>
+            <td><strong>Licensing Model</strong></td>
+            <td>Patent-encumbered (royalty-bearing)</td>
+            <td>Multiple patent pools; complex licensing</td>
+            <td>Open-source and royalty-free</td>
+          </tr>
+          <tr>
+            <td><strong>Primary Use Cases</strong></td>
+            <td>Full HD video, WebRTC conferencing, legacy compatibility</td>
+            <td>4K/8K UHD streaming, mobile camera capture</td>
+            <td>Large-scale web streaming (reducing CDN bandwidth)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Table sources: Synthesized from Wiegand et al. (2003, <em>IEEE TCSVT</em>), Sullivan et al. (2012, <em>IEEE TCSVT</em>), and the Alliance for Open Media AV1 Specification (2018).</p>
+
+      <h2>Real-World Applications</h2>
+      <ol>
+        <li>
+          <strong>4K Ultra-HD Video Streaming Platforms:</strong>
+          Services such as YouTube and Netflix deliver 4K video using H.265/HEVC and royalty-free AV1 codecs. By leveraging larger coding partitions (64×64 CTUs and 128×128 Superblocks) alongside refined inter-frame motion prediction, these codecs substantially lower required bitrates without degrading perceptual quality, reducing buffering on mobile networks and cutting CDN bandwidth costs. <em>Source &amp; Supported Claim:</em> Sullivan et al. (2012) demonstrate that HEVC reduces bitrate by roughly 50% compared to H.264 at equivalent perceptual quality, while the AOMedia AV1 Specification (2018) defines open coding tools tailored for web streaming.
+        </li>
+        <li>
+          <strong>Low-Latency Video Conferencing (WebRTC):</strong>
+          Real-time communication tools avoid bi-directional B-frames because waiting for future reference frames introduces unacceptable conversational delay. Instead, systems commonly use the H.264 Constrained Baseline Profile—relying strictly on I-frames and P-frames—and leverage ubiquitous hardware decoders to minimize power consumption. <em>Source &amp; Supported Claim:</em> Recommendation ITU-T H.264 defines low-delay profiles without B-frames, and the FFmpeg H.264 Encoding Guide notes that restricting B-frames and tuning GOP intervals are essential for real-time streaming latency control.
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Further Reading: Annotated Resources</h2>
+      <ol>
+        <li>
+          <strong>Recommendation ITU-T H.264: Advanced video coding for generic audiovisual services</strong> | International Telecommunication Union (ITU-T) | Technical Standard (First edition 2003, regularly updated) | <a href="https://www.itu.int/rec/T-REC-H.264" target="_blank" rel="noopener">https://www.itu.int/rec/T-REC-H.264</a> | <em>Concept Supported:</em> Macroblock partitioning, I/P/B picture types, and profile architecture in H.264/AVC | <em>Why Open It:</em> Authoritative international specification detailing exact syntax and profile constraints for inter-frame prediction.
+        </li>
+        <li>
+          <strong>Overview of the High Efficiency Video Coding (HEVC) Standard</strong> | Gary J. Sullivan, Jens-Rainer Ohm, Woo-Jin Han, and Thomas Wiegand | Peer-Reviewed Journal Paper (<em>IEEE Transactions on Circuits and Systems for Video Technology</em>, Vol. 22, No. 12, 2012) | <a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener">https://doi.org/10.1109/TCSVT.2012.2221191</a> | <em>Concept Supported:</em> Coding Tree Units (CTUs), motion estimation/compensation enhancements, and HEVC bitrate reduction over H.264 | <em>Why Open It:</em> Written by the standardization leads, clearly illustrating how quadtree block partitioning improves high-resolution compression efficiency.
+        </li>
+        <li>
+          <strong>AV1 Bitstream &amp; Decoding Process Specification</strong> | Alliance for Open Media (AOMedia) | Open Technical Specification (2018) | <a href="https://aomediacodec.github.io/av1-spec/" target="_blank" rel="noopener">https://aomediacodec.github.io/av1-spec/</a> | <em>Concept Supported:</em> Royalty-free AV1 architecture, 128×128 Superblocks, and modern inter-prediction tools | <em>Why Open It:</em> Essential primary reference explaining how modern web platforms bypass patent royalties while pushing bitrate efficiency further.
+        </li>
+        <li>
+          <strong>Overview of the H.264/AVC Video Coding Standard</strong> | Thomas Wiegand, Gary J. Sullivan, Gisle Bjontegaard, and Ajay Luthra | Peer-Reviewed Journal Paper (<em>IEEE Transactions on Circuits and Systems for Video Technology</em>, Vol. 13, No. 7, 2003) | <a href="https://doi.org/10.1109/TCSVT.2003.815165" target="_blank" rel="noopener">https://doi.org/10.1109/TCSVT.2003.815165</a> | <em>Concept Supported:</em> Multi-frame motion compensation and variable block-size motion estimation | <em>Why Open It:</em> Accessible foundational paper explaining why hybrid video coding in H.264 outperformed earlier MPEG-2 designs.
+        </li>
+        <li>
+          <strong>FFmpeg H.264 Video Encoding Guide</strong> | FFmpeg Community | Official Technical Documentation (Continuously updated) | <a href="https://trac.ffmpeg.org/wiki/Encode/H.264" target="_blank" rel="noopener">https://trac.ffmpeg.org/wiki/Encode/H.264</a> | <em>Concept Supported:</em> Bitrate control modes (CRF, CBR, VBR) and encoder speed-versus-efficiency presets | <em>Why Open It:</em> Connects theoretical codec concepts to practical command-line encoding trade-offs between file size, quality, and encoding speed.
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Connections to Other Sections</h2>
+      <ul>
+        <li>
+          <a href="section-1.html">Section 1 (Compression Fundamentals)</a>: Section 1 establishes spatial redundancy removal, Discrete Cosine Transform (DCT), and entropy coding, which form the core of intra-frame (I-frame) encoding; this section extends those principles into the temporal domain via motion estimation and inter-frame prediction (P- and B-frames).
+        </li>
+        <li>
+          <a href="section-6.html">Section 6 (Applications and Emerging Developments)</a>: The bitrate efficiency, licensing models, and latency characteristics of H.264, H.265, and AV1 analyzed here directly govern how adaptive bitrate streaming protocols (HLS and MPEG-DASH) and real-time video applications in Section 6 dynamically switch video streams across varying network conditions.
+        </li>
+      </ul>
+
+      <h2>Learning Reflection</h2>
+      <p>
+        Synthesizing video compression technologies showed me that codec design is a multi-dimensional trade-off among spatial/temporal efficiency, computational complexity, and latency. A <strong>common misconception</strong> among beginners is assuming that maximum compression settings—such as enabling numerous B-frames or always choosing the newest AV1 codec—are optimal for every scenario. In practice, B-frames require waiting for subsequent frames to decode, creating noticeable lag in live video calls, while AV1's heavy encoding complexity can overwhelm older hardware during real-time capture. Furthermore, I <strong>verified a key claim</strong> in Gary J. Sullivan et al.'s 2012 <em>IEEE TCSVT</em> paper (DOI: 10.1109/TCSVT.2012.2221191): at equal subjective visual quality, H.265/HEVC achieves an average bitrate reduction of approximately 50% compared to H.264/AVC, explaining why modern 4K streaming relies heavily on newer standards.
+      </p>
+
+      <h2>AI and Source Use</h2>
+      <p>
+        Generative AI (Gemini) was used to help organize the section outline, refine English academic phrasing, and structure the layout of the self-created SVG diagram. All technical definitions, partition dimensions (16×16 Macroblocks, 64×64 CTUs, 128×128 Superblocks), and bitrate reduction figures were independently verified against the official ITU-T H.264/H.265 standards, the AOMedia AV1 specification, and peer-reviewed IEEE papers, and all external URLs and DOIs were tested for accessibility.
+      </p>
+    </section>
+  </main>
+
+  <footer>Final Group Project Learning Hub · Section 3: Video Compression Technologies</footer>
+</body>
+</html>
