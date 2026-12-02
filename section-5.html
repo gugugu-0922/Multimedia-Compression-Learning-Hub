@@ -1,1 +1,291 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 5 章｜章節名稱待填｜多媒體學習站</title><link rel="stylesheet" href="style.css"></head><body><header><p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p><h1>第 5 章｜章節名稱待填</h1><nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav></header><main><section class="notice">這是填寫提示，請以自己的內容取代，並刪除未使用的提示。每頁需各自完成所有要求。</section><section><h2>章節主題與負責人</h2><p>章節名稱：待填｜姓名：待填｜學號：待填</p><h2>核心概念</h2><p>待填：用自己的話說明技術原理、重要概念及適用情境。</p><h2>自製概念圖</h2><p>待填：插入自製圖與圖說，註明使用的素材來源。例：&lt;img src="images/diagram.png" alt="圖的文字說明"&gt;</p><h2>比較或結構化摘要</h2><table><tr><th>比較項目</th><th>方法 A</th><th>方法 B</th></tr><tr><td>待填</td><td>待填</td><td>待填</td></tr></table><p>表格資料來源：待填。</p><h2>實際應用</h2><ol><li>案例一：待填；來源與支持的主張：待填。</li><li>案例二：待填；來源與支持的主張：待填。</li></ol></section><section><h2>延伸閱讀：至少五項附註資源</h2><p>每項須附完整標題、作者／組織、類型、年份（如有）、有效 DOI／網址、支持概念和閱讀理由。至少一項須為權威技術資料。</p><ol><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li></ol></section><section><h2>與其他章節的關係</h2><ul><li><a href="section-1.html">第 1 章</a>：待填兩者之間的具體概念關係。</li><li><a href="section-2.html">第 2 章</a>：待填兩者之間的具體概念關係。</li></ul><h2>學習反思</h2><p>待填：約 100–150 字；包含主要心得、一項限制或常見誤解、以及一項已查證的主張及其來源。</p><h2>AI and Source Use</h2><p>待填：使用的 AI 工具與用途；若未使用也請註明，並說明如何查證資料。</p></section></main><footer>期末專題學習網站範本 · 請以各組內容取代所有提示文字</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sections 5 &amp; 6 | Compression Comparisons, Applications &amp; Emerging Developments | Multimedia Learning Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
+    <h1>Sections 5 &amp; 6 | Comparison of Compression Technologies, Applications &amp; Emerging Developments</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="requirements.html">Requirements</a>
+      <a href="github-guide.html">GitHub Guide</a>
+      <a href="resources.html">Resource Library</a>
+      <a href="contributions.html">Team Contributions</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Section Topic &amp; Author</h2>
+      <p><strong>Theme:</strong> Topic #1 &mdash; Multimedia Compression | <strong>Sections:</strong> Section 5 (Comparison of Compression Technologies) &amp; Section 6 (Applications and Emerging Developments, combined for a 5-member group) | <strong>Author:</strong> Shou-Liang Chen (陳守亮) | <strong>Student ID:</strong> 1140324</p>
+
+      <h2>Core Concepts</h2>
+      <p>Choosing a multimedia compression format is rarely about finding a single codec with the smallest file size. Instead, engineers balance three competing constraints: <strong>compression efficiency</strong> (bitrate savings at a target perceptual quality), <strong>computational complexity and latency</strong> (encoding speed, decoding power consumption, and algorithmic delay), and <strong>interoperability</strong> (hardware decoder availability, browser support, and patent licensing). Newer codecs such as AV1 and H.266/VVC pack substantially more visual information into fewer bits than older standards like H.264/AVC, yet they demand heavier encoding computation and newer client hardware for power-efficient playback.</p>
+
+      <p>Because real-world networks fluctuate constantly across Wi-Fi, 5G, and congested mobile links, modern delivery systems pair multiple codecs with <strong>Adaptive Bitrate (ABR) streaming</strong> protocols such as HTTP Live Streaming (HLS) and MPEG-DASH. Rather than serving one static video file, servers encode media into a multi-resolution "bitrate ladder" split into short HTTP segments (typically 2&ndash;6 seconds). The client player continuously measures throughput and buffer occupancy, switching smoothly between renditions to prevent rebuffering while matching each device's hardware decoding capabilities.</p>
+
+      <p><strong>Practical Codec Selection Guide:</strong></p>
+      <ul>
+        <li><strong>Web Images:</strong> Use <strong>WebP</strong> or <strong>AVIF</strong> for photographs and web graphics to cut page weight, keeping <strong>JPEG</strong> or <strong>PNG</strong> as universal fallbacks when legacy compatibility or lossless editing is required.</li>
+        <li><strong>Streaming &amp; Mobile Video:</strong> Maintain <strong>H.264/AVC</strong> for universal playback, deploy <strong>H.265/HEVC</strong> or royalty-free <strong>AV1</strong> for bandwidth-heavy 1080p/4K streams on hardware-supported devices, and monitor <strong>H.266/VVC</strong> for future UHD and 360&deg; pipelines.</li>
+        <li><strong>Audio &amp; Real-Time Communication:</strong> Select <strong>Opus</strong> for VoIP, conferencing, and adaptive streaming; use <strong>AAC</strong> where broad legacy hardware support is required; choose <strong>FLAC</strong> strictly for lossless archival and high-fidelity distribution.</li>
+      </ul>
+
+      <h2>Student-Created Concept Diagram</h2>
+      <figure>
+        <svg viewBox="0 0 860 365" role="img" aria-label="Diagram comparing the compression trade-off triangle and the adaptive bitrate streaming pipeline" style="width:100%;max-width:860px;height:auto;display:block;margin:1rem auto;background:#ffffff;border:1px solid #d0d7de;border-radius:8px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+          <!-- Header -->
+          <rect x="0" y="0" width="860" height="42" fill="#f6f8fa"/>
+          <line x1="0" y1="42" x2="860" y2="42" stroke="#d0d7de" stroke-width="1"/>
+          <text x="430" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Codec Selection Trade-Offs &amp; Adaptive Bitrate (ABR) Delivery Pipeline</text>
+
+          <!-- Left Panel: Compression Trade-Off Triangle -->
+          <rect x="18" y="56" width="356" height="292" rx="6" fill="#fbfcfd" stroke="#d0d7de" stroke-width="1"/>
+          <text x="196" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#0969da">A. Compression Engineering Trade-Offs</text>
+
+          <polygon points="196,120 96,282 296,282" fill="#ddf4ff" fill-opacity="0.45" stroke="#0969da" stroke-width="2"/>
+
+          <!-- Vertices Labels -->
+          <text x="196" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">Bitrate Efficiency</text>
+          <text x="196" y="113" text-anchor="middle" font-size="10" fill="#57606a">Smaller files / Lower bandwidth</text>
+
+          <text x="96" y="302" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">Low Compute &amp; Latency</text>
+          <text x="96" y="316" text-anchor="middle" font-size="10" fill="#57606a">Fast encode / Real-time</text>
+
+          <text x="296" y="302" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">Interoperability</text>
+          <text x="296" y="316" text-anchor="middle" font-size="10" fill="#57606a">Hardware &amp; licensing</text>
+
+          <!-- Codec Pills -->
+          <rect x="148" y="146" width="96" height="24" rx="12" fill="#0969da"/>
+          <text x="196" y="162" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">AV1 / VVC / AVIF</text>
+
+          <rect x="86" y="242" width="96" height="24" rx="12" fill="#1a7f37"/>
+          <text x="134" y="258" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">Opus / PNG</text>
+
+          <rect x="210" y="242" width="96" height="24" rx="12" fill="#9a6700"/>
+          <text x="258" y="258" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">H.264 / JPEG</text>
+
+          <rect x="146" y="198" width="100" height="24" rx="12" fill="#ffffff" stroke="#57606a" stroke-width="1"/>
+          <text x="196" y="214" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1f2328">HEVC / WebP / AAC</text>
+
+          <!-- Right Panel: ABR Pipeline -->
+          <rect x="392" y="56" width="450" height="292" rx="6" fill="#fbfcfd" stroke="#d0d7de" stroke-width="1"/>
+          <text x="617" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#0969da">B. Adaptive Bitrate (ABR) Delivery (HLS / MPEG-DASH)</text>
+
+          <!-- Step 1 -->
+          <rect x="412" y="92" width="410" height="54" rx="6" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+          <text x="617" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">1. Multi-Codec Encoding &amp; HTTP Segmentation</text>
+          <text x="617" y="131" text-anchor="middle" font-size="10.5" fill="#57606a">Master media encoded into 2&ndash;6 s chunks across matching codec profiles</text>
+
+          <!-- Arrow 1 -->
+          <line x1="617" y1="146" x2="617" y2="164" stroke="#57606a" stroke-width="2"/>
+          <polygon points="612,162 622,162 617,170" fill="#57606a"/>
+
+          <!-- Step 2 -->
+          <rect x="412" y="172" width="410" height="76" rx="6" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+          <text x="617" y="191" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">2. Bitrate Ladder &amp; Manifest Playlist (.m3u8 / .mpd)</text>
+
+          <rect x="424" y="201" width="120" height="36" rx="4" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+          <text x="484" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0969da">High (1080p / 4K)</text>
+          <text x="484" y="230" text-anchor="middle" font-size="10" fill="#1f2328">AV1 / HEVC + Opus</text>
+
+          <rect x="557" y="201" width="120" height="36" rx="4" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+          <text x="617" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1a7f37">Medium (720p)</text>
+          <text x="617" y="230" text-anchor="middle" font-size="10" fill="#1f2328">AV1 / H.264 + AAC</text>
+
+          <rect x="690" y="201" width="120" height="36" rx="4" fill="#fff8c5" stroke="#9a6700" stroke-width="1"/>
+          <text x="750" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9a6700">Low (360p / Fallback)</text>
+          <text x="750" y="230" text-anchor="middle" font-size="10" fill="#1f2328">H.264 + AAC</text>
+
+          <!-- Arrow 2 -->
+          <line x1="617" y1="248" x2="617" y2="266" stroke="#57606a" stroke-width="2"/>
+          <polygon points="612,264 622,264 617,272" fill="#57606a"/>
+
+          <!-- Step 3 -->
+          <rect x="412" y="274" width="410" height="58" rx="6" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+          <text x="617" y="295" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">3. Client Adaptive Player (Web, Mobile &amp; Smart TV)</text>
+          <text x="617" y="314" text-anchor="middle" font-size="10.5" fill="#57606a">Dynamically selects segments based on bandwidth, buffer, &amp; HW decoders</text>
+        </svg>
+        <figcaption><strong>Figure 1:</strong> Original concept diagram created by Shou-Liang Chen (1140324) illustrating (A) the three-way trade-off among bitrate efficiency, computational complexity/latency, and interoperability, and (B) how Adaptive Bitrate (ABR) streaming combines multi-codec ladders with segmented HTTP delivery. Synthesized from Sullivan et al. (2012), AOMedia AV1 Specification, IETF RFC 6716, and IETF RFC 8216.</figcaption>
+      </figure>
+
+      <h2>Structured Comparison Summaries</h2>
+      <p>Because compression requirements differ fundamentally across media types, meaningful comparisons must be performed within matching categories.</p>
+
+      <h3>Table 1: Video Codec Comparison (Matching Category: Video)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Codec</th>
+            <th>Compression Efficiency</th>
+            <th>Computational Complexity</th>
+            <th>Licensing &amp; Interoperability</th>
+            <th>Primary Use Cases</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>H.264 / AVC</strong></td>
+            <td>Baseline benchmark for modern digital video</td>
+            <td>Low encoding and decoding cost</td>
+            <td>Patent-encumbered (broadly licensed); near-universal hardware support</td>
+            <td>Universal web fallback, conferencing, broadcast, legacy devices</td>
+          </tr>
+          <tr>
+            <td><strong>H.265 / HEVC</strong></td>
+            <td>~50% bitrate reduction vs. H.264 at equal perceptual quality</td>
+            <td>Significantly higher encoding complexity than H.264</td>
+            <td>Multiple patent pools; strong mobile/TV hardware support, limited open-web adoption</td>
+            <td>4K/HDR streaming, Apple/mobile ecosystems, UHD broadcast</td>
+          </tr>
+          <tr>
+            <td><strong>AV1</strong></td>
+            <td>High efficiency, generally outperforming H.264 and rivaling/exceeding HEVC</td>
+            <td>Very high encoding cost (improving with optimized encoders); moderate decoding</td>
+            <td>Royalty-free (AOMedia); broad modern browser and newer hardware support</td>
+            <td>High-scale web streaming (YouTube, Netflix), WebRTC, mobile bandwidth saving</td>
+          </tr>
+          <tr>
+            <td><strong>H.266 / VVC</strong></td>
+            <td>Designed for further substantial bitrate savings beyond HEVC (~30&ndash;50% target)</td>
+            <td>Highest encoding and decoding complexity among mainstream standards</td>
+            <td>Patent-licensed; emerging software decoders, early-stage hardware rollout</td>
+            <td>Next-generation 4K/8K UHD, HDR, 360&deg; immersive and screen content</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Table 2: Image Format Comparison (Matching Category: Still Images)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Format</th>
+            <th>Compression Mode</th>
+            <th>File Size vs. Visual Quality</th>
+            <th>Compute &amp; Features</th>
+            <th>Interoperability &amp; Best Fit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>JPEG</strong></td>
+            <td>Lossy (DCT-based)</td>
+            <td>Good for photos; noticeable blocking artifacts at low bitrates</td>
+            <td>Very fast; no transparency or animation</td>
+            <td>Universal support across all browsers, cameras, and OSes</td>
+          </tr>
+          <tr>
+            <td><strong>PNG</strong></td>
+            <td>Lossless (DEFLATE)</td>
+            <td>Exact pixel preservation; large files for complex photos</td>
+            <td>Fast decoding; supports full alpha transparency</td>
+            <td>Universal support; ideal for UI icons, diagrams, and crisp text</td>
+          </tr>
+          <tr>
+            <td><strong>WebP</strong></td>
+            <td>Lossy &amp; Lossless</td>
+            <td>25&ndash;34% smaller than JPEG (lossy) and ~26% smaller than PNG (lossless)</td>
+            <td>Moderate encode cost; supports alpha and animation</td>
+            <td>Supported across all modern browsers; strong default for web delivery</td>
+          </tr>
+          <tr>
+            <td><strong>AVIF</strong></td>
+            <td>Lossy &amp; Lossless (AV1 intra-frame)</td>
+            <td>Superior compression at low bitrates with wide color gamut and HDR</td>
+            <td>Heavier encoding/decoding than JPEG and WebP</td>
+            <td>Royalty-free; widely supported in modern browsers for hero web images</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Table 3: Audio Codec Comparison (Matching Category: Digital Audio)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Codec</th>
+            <th>Compression Mode</th>
+            <th>Efficiency &amp; Bitrate Range</th>
+            <th>Latency &amp; Compute</th>
+            <th>Interoperability &amp; Best Fit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>FLAC</strong></td>
+            <td>Lossless</td>
+            <td>Typically 40&ndash;60% size reduction with zero signal loss</td>
+            <td>Very low decoding complexity</td>
+            <td>Open/royalty-free; archival storage and lossless music streaming</td>
+          </tr>
+          <tr>
+            <td><strong>MP3</strong></td>
+            <td>Lossy (perceptual)</td>
+            <td>Legacy efficiency; typically needs 192&ndash;320 kb/s for transparent stereo</td>
+            <td>Very low compute; higher framing delay</td>
+            <td>Universal legacy compatibility across older media players</td>
+          </tr>
+          <tr>
+            <td><strong>AAC</strong></td>
+            <td>Lossy (perceptual)</td>
+            <td>Higher quality than MP3 at comparable bitrates (e.g., 128&ndash;256 kb/s)</td>
+            <td>Low decode cost; moderate algorithmic delay</td>
+            <td>Standard in HLS streaming, Bluetooth audio, iOS/Android ecosystems</td>
+          </tr>
+          <tr>
+            <td><strong>Opus</strong></td>
+            <td>Lossy (hybrid SILK + CELT)</td>
+            <td>High quality across 6&ndash;510 kb/s for both speech and fullband music</td>
+            <td>Ultra-low delay (2.5&ndash;60 ms frames); lightweight software execution</td>
+            <td>Royalty-free IETF standard; mandatory in WebRTC and modern streaming</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><strong>Table Sources:</strong> Synthesized from Sullivan et al. (2012, IEEE TCSVT), AOMedia AV1 &amp; AVIF Specifications, ITU-T H.266 Recommendation, IETF RFC 6716 (Opus), and Google Developers WebP Compression Study.</p>
+
+      <h2>Real-World Applications &amp; Case Studies</h2>
+      <ol>
+        <li><strong>Case 1 &mdash; Adaptive Bitrate (ABR) Streaming over Mobile and Broadband Networks:</strong> Major video platforms deliver streams using segmented HTTP protocols such as HLS and MPEG-DASH, packaging multiple resolution and bitrate tracks so mobile users on fluctuating 4G/5G connections maintain continuous playback. Rather than committing to a single codec, platforms serve H.264/AVC for universal compatibility while deploying HEVC and royalty-free AV1 on newer devices to cut CDN bandwidth costs and improve visual quality at constrained mobile bitrates. <em>Sources &amp; supported claims:</em> IETF RFC 8216 defines HTTP Live Streaming's segmented playlist switching mechanism; Sullivan et al. (2012) document HEVC's ~50% bitrate savings over H.264/AVC; the AOMedia AV1 Specification defines the open, royalty-free bitstream enabling broad web and streaming deployment.</li>
+        <li><strong>Case 2 &mdash; Low-Latency Real-Time Communication (WebRTC &amp; VoIP):</strong> Interactive conferencing platforms (such as browser-based video calls and voice chat apps) cannot buffer several seconds of audio like on-demand streaming does. They rely on Opus because it adapts dynamically to packet loss and changing bandwidth while maintaining crisp speech intelligibility and low delay. <em>Source &amp; supported claim:</em> IETF RFC 6716 specifies Opus's hybrid SILK (speech) and CELT (general audio) architecture, scaling seamlessly from 6 kb/s narrowband speech to 510 kb/s fullband stereo with frame sizes as short as 2.5 ms.</li>
+        <li><strong>Case 3 &mdash; Bandwidth-Efficient Web Image Delivery:</strong> High-traffic e-commerce and news websites use HTML <code>&lt;picture&gt;</code> fallback chains to serve AVIF or WebP to modern browsers and JPEG/PNG to older clients, accelerating page load times and lowering mobile data usage without perceptible visual degradation. <em>Sources &amp; supported claims:</em> Google's WebP documentation reports 25&ndash;34% smaller lossy files than comparable JPEGs at equivalent SSIM quality and ~26% smaller lossless files than PNGs; AOMedia's AV1 ecosystem extends intra-frame coding to AVIF for even higher compression efficiency.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Further Reading: Annotated Curated Resources</h2>
+      <ol>
+        <li><strong>Overview of the High Efficiency Video Coding (HEVC) Standard</strong> | Gary J. Sullivan, Jens-Rainer Ohm, Woo-Jin Han, and Thomas Wiegand (IEEE Transactions on Circuits and Systems for Video Technology, Vol. 22, No. 12, pp. 1649&ndash;1668) | Peer-Reviewed Journal Paper, 2012 | DOI: <a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/TCSVT.2012.2221191</a> | <strong>Concept supported:</strong> Quantitative bitrate-efficiency vs. complexity trade-offs between H.264/AVC and H.265/HEVC. | <strong>Why read it:</strong> Written by the lead architects of HEVC, this authoritative primary paper clearly summarizes the coding tools that yield roughly 50% bitrate savings over H.264/AVC and explains the associated encoding complexity cost.</li>
+        <li><strong>AV1 Bitstream &amp; Decoding Process Specification</strong> | Alliance for Open Media (AOMedia) | Official Technical Specification, 2019 (continuously maintained) | URL: <a href="https://aomediacodec.github.io/av1-spec/" target="_blank" rel="noopener noreferrer">https://aomediacodec.github.io/av1-spec/</a> | <strong>Concept supported:</strong> Open, royalty-free next-generation video compression, interoperability governance, and the technical foundation behind AVIF. | <strong>Why read it:</strong> Reviewing the official specification demonstrates how industry consortia standardize royalty-free video tools to accelerate browser, mobile, and streaming adoption without multi-pool patent friction.</li>
+        <li><strong>Recommendation ITU-T H.266: Versatile Video Coding (VVC)</strong> | International Telecommunication Union (ITU-T) | International Technical Standard, 2020 (subsequent editions) | URL: <a href="https://www.itu.int/rec/T-REC-H.266" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-H.266</a> | <strong>Concept supported:</strong> Emerging video compression standards targeting 4K/8K UHD, HDR, 360&deg; video, and screen content coding. | <strong>Why read it:</strong> This primary standards portal provides authoritative access to the H.266/VVC specification, helping learners understand where state-of-the-art video compression is heading and why hardware deployment lags behind standardization.</li>
+        <li><strong>RFC 6716: Definition of the Opus Audio Codec</strong> | Jean-Marc Valin, Koen Vos, and Timothy B. Terriberry (Internet Engineering Task Force, IETF) | Internet Technical Standard, 2012 | DOI: <a href="https://doi.org/10.17487/RFC6716" target="_blank" rel="noopener noreferrer">https://doi.org/10.17487/RFC6716</a> | <strong>Concept supported:</strong> Audio codec comparison (speech vs. music efficiency, bitrate scalability, and ultra-low algorithmic latency) and real-time communication. | <strong>Why read it:</strong> Unlike proprietary audio specs, RFC 6716 is openly readable and directly explains how combining linear prediction (SILK) with transform coding (CELT) enables a single codec to dominate WebRTC and modern interactive audio.</li>
+        <li><strong>RFC 8216: HTTP Live Streaming (HLS)</strong> | Roger Pantos and William May (IETF / Apple Inc.) | Informational Internet Standard, 2017 | DOI: <a href="https://doi.org/10.17487/RFC8216" target="_blank" rel="noopener noreferrer">https://doi.org/10.17487/RFC8216</a> | <strong>Concept supported:</strong> Adaptive Bitrate (ABR) streaming architecture, segmented HTTP delivery, and multi-rendition media playlists. | <strong>Why read it:</strong> It provides a concrete, protocol-level explanation of how compressed media streams are segmented and switched dynamically over standard web infrastructure to handle variable mobile network conditions.</li>
+        <li><strong>WebP: A New Image Format for the Web (Documentation &amp; Compression Study)</strong> | Google Developers | Official Technical Documentation &amp; Empirical Benchmark, ongoing | URL: <a href="https://developers.google.com/speed/webp" target="_blank" rel="noopener noreferrer">https://developers.google.com/speed/webp</a> | <strong>Concept supported:</strong> Web image delivery comparison (JPEG vs. PNG vs. WebP) and perceptual quality vs. file size trade-offs. | <strong>Why read it:</strong> It translates compression theory into measurable web-performance benchmarks, showing students how both lossy and lossless modes save bandwidth across real web image datasets.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Connections to Other Sections</h2>
+      <ul>
+        <li><a href="section-1.html">Section 1: Compression Fundamentals</a> &mdash; Establishes the concepts of redundancy, lossless vs. lossy coding, and rate-distortion trade-offs that directly explain why the codecs compared on this page cannot simultaneously maximize compression ratio, minimize compute cost, and achieve zero distortion.</li>
+        <li><a href="section-2.html">Section 2: Image Compression Technologies</a> &mdash; Details the internal transform, quantization, and predictive mechanisms behind JPEG, PNG, WebP, and AVIF; this page synthesizes those formats into a cross-format trade-off table and web-delivery selection guide.</li>
+        <li><a href="section-3.html">Section 3: Video Compression Technologies</a> &mdash; Explains inter-frame prediction, motion compensation, and codec architectures for H.264, H.265, and AV1; this page builds on those mechanics to compare computational/licensing trade-offs, introduce H.266/VVC, and show how Adaptive Bitrate streaming deploys multiple codecs in production.</li>
+        <li><a href="section-4.html">Section 4: Audio Compression Technologies</a> &mdash; Covers sampling, perceptual masking, and coding principles for MP3, AAC, Opus, and FLAC; this page evaluates those codecs side-by-side for latency and interoperability in real-time WebRTC and streaming workflows.</li>
+      </ul>
+
+      <h2>Learning Reflection</h2>
+      <p>Combining compression comparisons with real-world deployment taught me that codec selection is fundamentally an engineering trade-off rather than a search for a single "best" format. A common misconception is that adopting the newest codec with the highest compression ratio automatically improves user experience. In practice, superior bitrate efficiency often demands substantially higher encoding complexity, dedicated hardware decoders to avoid mobile battery drain, and clear licensing terms for broad interoperability. To verify core technical claims, I consulted Sullivan et al. (2012) in IEEE TCSVT, confirming that HEVC reduces bitrates by approximately 50% compared to H.264/AVC at equal perceptual video quality, while cross-checking IETF RFC 6716 to confirm Opus supports 6&ndash;510 kb/s and 2.5&ndash;60 ms frames for low-latency communication. Understanding these constraints bridges theoretical coding efficiency with practical multimedia systems.</p>
+
+      <h2>AI and Source Use</h2>
+      <p>Google Gemini was used during drafting to organize the merged structure for Sections 5 and 6, refine academic English phrasing, format the semantic HTML tables, and prototype the inline SVG diagram layout. All technical claims, quantitative benchmarks, codec specifications, and external URLs/DOIs were independently reviewed and verified against primary authoritative sources, including IEEE TCSVT (Sullivan et al., 2012), IETF RFC 6716, IETF RFC 8216, ITU-T H.266, the AOMedia AV1 Specification, and Google Developers' official WebP documentation. No AI-generated statistics or unverified references were retained.</p>
+    </section>
+  </main>
+
+  <footer>Introduction to Multimedia Communications · Topic #1: Multimedia Compression · Authored by Shou-Liang Chen (1140324)</footer>
+</body>
+</html>
