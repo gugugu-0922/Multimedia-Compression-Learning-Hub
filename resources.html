@@ -1,113 +1,113 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>小組資源庫｜多媒體學習站</title>
+  <title>Resource Library | Multimedia Learning Hub</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
-    <h1>小組資源庫</h1>
+    <h1>Resource Library</h1>
     <nav>
-      <a href="index.html">首頁</a>
-      <a href="requirements.html">作業要求</a>
-      <a href="github-guide.html">GitHub 教學</a>
-      <a href="resources.html">資源庫</a>
-      <a href="contributions.html">分工紀錄</a>
+      <a href="index.html">Home</a>
+      <a href="requirements.html">Requirements</a>
+      <a href="github-guide.html">GitHub Guide</a>
+      <a href="resources.html">Resource Library</a>
+      <a href="contributions.html">Contributions</a>
     </nav>
   </header>
 
   <main>
     <section>
-      <p>依論文、標準、教學及工具分類整理全組引用資料；相同連結可合併。每位學生的個人頁面仍須有各自的五項資源附註。</p>
+      <p>Organized index of cited papers, standards, tutorials, and tools across the group; duplicate links are consolidated here, while each individual section page retains its own five annotated resources.</p>
 
-      <h2>論文與標準</h2>
+      <h2>Papers &amp; Technical Standards</h2>
       <ol>
         <li>
-          <strong>A Mathematical Theory of Communication</strong>（期刊論文）｜作者：Claude E. Shannon（Bell System Technical Journal）｜年份：1948｜DOI／網址：<a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/j.1538-7305.1948.tb01338.x</a>｜相關章節：<a href="section-1.html">Section 1（Compression Fundamentals）</a>｜內容重點：定義資訊熵（Entropy）與無失真資料壓縮的理論極限。
+          <strong>A Mathematical Theory of Communication</strong> (Journal Paper) | Author: Claude E. Shannon (Bell System Technical Journal) | Year: 1948 | DOI/URL: <a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/j.1538-7305.1948.tb01338.x</a> | Related Section: <a href="section-1.html">Section 1 (Compression Fundamentals)</a> | Key Focus: Defines information entropy and the theoretical lower bound of lossless data compression.
         </li>
         <li>
-          <strong>A Method for the Construction of Minimum-Redundancy Codes</strong>（學術論文）｜作者：David A. Huffman（Proceedings of the IRE）｜年份：1952｜DOI／網址：<a href="https://doi.org/10.1109/JRPROC.1952.273898" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/JRPROC.1952.273898</a>｜相關章節：<a href="section-1.html">Section 1（Compression Fundamentals）</a>｜內容重點：提出霍夫曼編碼（Huffman Coding）演算法，為現代熵編碼核心基礎。
+          <strong>A Method for the Construction of Minimum-Redundancy Codes</strong> (Academic Paper) | Author: David A. Huffman (Proceedings of the IRE) | Year: 1952 | DOI/URL: <a href="https://doi.org/10.1109/JRPROC.1952.273898" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/JRPROC.1952.273898</a> | Related Section: <a href="section-1.html">Section 1 (Compression Fundamentals)</a> | Key Focus: Introduces the Huffman coding algorithm, forming the foundation of modern entropy coding.
         </li>
         <li>
-          <strong>The JPEG Still Picture Compression Standard</strong>（期刊論文）｜作者：Gregory K. Wallace（Communications of the ACM）｜年份：1991｜DOI／網址：<a href="https://doi.org/10.1145/103085.103089" target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/103085.103089</a>｜相關章節：<a href="section-2.html">Section 2（Image Compression Technologies）</a>｜內容重點：解析 8×8 離散餘弦轉換（DCT）、量化表與 JPEG 基準編碼架構。
+          <strong>The JPEG Still Picture Compression Standard</strong> (Journal Paper) | Author: Gregory K. Wallace (Communications of the ACM) | Year: 1991 | DOI/URL: <a href="https://doi.org/10.1145/103085.103089" target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/103085.103089</a> | Related Section: <a href="section-2.html">Section 2 (Image Compression Technologies)</a> | Key Focus: Explains 8×8 Discrete Cosine Transform (DCT), quantization tables, and the baseline JPEG encoding architecture.
         </li>
         <li>
-          <strong>ITU-T Recommendation T.81: Digital Compression and Coding of Continuous-Tone Still Images</strong>（國際技術標準）｜作者／組織：International Telecommunication Union (ITU-T)｜年份：1992｜DOI／網址：<a href="https://www.itu.int/rec/T-REC-T.81" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-T.81</a>｜相關章節：<a href="section-2.html">Section 2（Image Compression Technologies）</a>｜內容重點：定義 JPEG 基準、漸進式與無失真模式的正式位元流規範。
+          <strong>ITU-T Recommendation T.81: Digital Compression and Coding of Continuous-Tone Still Images</strong> (International Technical Standard) | Organization: International Telecommunication Union (ITU-T) | Year: 1992 | URL: <a href="https://www.itu.int/rec/T-REC-T.81" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-T.81</a> | Related Section: <a href="section-2.html">Section 2 (Image Compression Technologies)</a> | Key Focus: Defines normative bitstream specifications for baseline, progressive, and lossless JPEG modes.
         </li>
         <li>
-          <strong>RFC 1951: DEFLATE Compressed Data Format Specification Version 1.3</strong>（網際網路技術標準）｜作者／組織：P. Deutsch / IETF｜年份：1996｜DOI／網址：<a href="https://datatracker.ietf.org/doc/html/rfc1951" target="_blank" rel="noopener noreferrer">https://datatracker.ietf.org/doc/html/rfc1951</a>｜相關章節：<a href="section-1.html">Section 1（Compression Fundamentals）</a>｜內容重點：規範結合 LZ77 字典編碼與霍夫曼編碼的無失真 DEFLATE 格式。
+          <strong>RFC 1951: DEFLATE Compressed Data Format Specification Version 1.3</strong> (Internet Technical Standard) | Author/Organization: P. Deutsch / IETF | Year: 1996 | URL: <a href="https://datatracker.ietf.org/doc/html/rfc1951" target="_blank" rel="noopener noreferrer">https://datatracker.ietf.org/doc/html/rfc1951</a> | Related Section: <a href="section-1.html">Section 1 (Compression Fundamentals)</a> | Key Focus: Specifies the lossless DEFLATE format combining LZ77 dictionary coding with Huffman coding.
         </li>
         <li>
-          <strong>Perceptual Coding of Digital Audio</strong>（期刊論文）｜作者：Ted Painter &amp; Andreas Spanias（Proceedings of the IEEE, Vol. 88, No. 4）｜年份：2000｜DOI／網址：<a href="https://doi.org/10.1109/5.842996" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/5.842996</a>｜相關章節：<a href="section-4.html">Section 4（Audio Compression Technologies）</a>｜內容重點：闡述心理聲學遮蔽效應（Psychoacoustic Masking）與 MDCT 感知音訊編碼原理。
+          <strong>Perceptual Coding of Digital Audio</strong> (Journal Paper) | Authors: Ted Painter &amp; Andreas Spanias (Proceedings of the IEEE, Vol. 88, No. 4) | Year: 2000 | DOI/URL: <a href="https://doi.org/10.1109/5.842996" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/5.842996</a> | Related Section: <a href="section-4.html">Section 4 (Audio Compression Technologies)</a> | Key Focus: Details psychoacoustic masking thresholds and MDCT-based perceptual audio coding principles.
         </li>
         <li>
-          <strong>Overview of the H.264/AVC Video Coding Standard</strong>（期刊論文）｜作者：Thomas Wiegand, Gary J. Sullivan, Gisle Bjontegaard, &amp; Ajay Luthra（IEEE TCSVT, Vol. 13, No. 7）｜年份：2003｜DOI／網址：<a href="https://doi.org/10.1109/TCSVT.2003.815165" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/TCSVT.2003.815165</a>｜相關章節：<a href="section-3.html">Section 3（Video Compression Technologies）</a>｜內容重點：說明 H.264/AVC 的多參考幀運動補償與可變區塊大小運動估計。
+          <strong>Overview of the H.264/AVC Video Coding Standard</strong> (Journal Paper) | Authors: Thomas Wiegand, Gary J. Sullivan, Gisle Bjontegaard, &amp; Ajay Luthra (IEEE TCSVT, Vol. 13, No. 7) | Year: 2003 | DOI/URL: <a href="https://doi.org/10.1109/TCSVT.2003.815165" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/TCSVT.2003.815165</a> | Related Section: <a href="section-3.html">Section 3 (Video Compression Technologies)</a> | Key Focus: Explains multi-frame motion compensation and variable block-size motion estimation in H.264/AVC.
         </li>
         <li>
-          <strong>Recommendation ITU-T H.264: Advanced video coding for generic audiovisual services</strong>（國際技術標準）｜作者／組織：International Telecommunication Union (ITU-T)｜年份：2003（持續更新）｜DOI／網址：<a href="https://www.itu.int/rec/T-REC-H.264" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-H.264</a>｜相關章節：<a href="section-3.html">Section 3（Video Compression Technologies）</a>｜內容重點：制定 H.264/AVC 巨集區塊（Macroblock）、I/P/B 幀類型與低延遲設定檔標準。
+          <strong>Recommendation ITU-T H.264: Advanced video coding for generic audiovisual services</strong> (International Technical Standard) | Organization: International Telecommunication Union (ITU-T) | Year: 2003 (continuously updated) | URL: <a href="https://www.itu.int/rec/T-REC-H.264" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-H.264</a> | Related Section: <a href="section-3.html">Section 3 (Video Compression Technologies)</a> | Key Focus: Establishes macroblock partitioning, I/P/B picture types, and low-delay profiles for H.264/AVC.
         </li>
         <li>
-          <strong>Portable Network Graphics (PNG) Specification</strong>（W3C 技術標準）｜作者／組織：World Wide Web Consortium (W3C)｜年份：持續維護｜DOI／網址：<a href="https://www.w3.org/TR/png/" target="_blank" rel="noopener noreferrer">https://www.w3.org/TR/png/</a>｜相關章節：<a href="section-2.html">Section 2（Image Compression Technologies）</a>｜內容重點：規範無失真空間預測列濾波器（Predictive Row Filtering）與 DEFLATE 影像封裝。
+          <strong>Portable Network Graphics (PNG) Specification</strong> (W3C Technical Standard) | Organization: World Wide Web Consortium (W3C) | Year: Continuously maintained | URL: <a href="https://www.w3.org/TR/png/" target="_blank" rel="noopener noreferrer">https://www.w3.org/TR/png/</a> | Related Section: <a href="section-2.html">Section 2 (Image Compression Technologies)</a> | Key Focus: Specifies lossless spatial predictive row filtering and DEFLATE image chunk packaging.
         </li>
         <li>
-          <strong>Overview of the High Efficiency Video Coding (HEVC) Standard</strong>（期刊論文｜已合併）｜作者：Gary J. Sullivan, Jens-Rainer Ohm, Woo-Jin Han, &amp; Thomas Wiegand（IEEE TCSVT, Vol. 22, No. 12）｜年份：2012｜DOI／網址：<a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/TCSVT.2012.2221191</a>｜相關章節：<a href="section-3.html">Section 3（Video Compression Technologies）</a>、<a href="section-5.html">Sections 5 &amp; 6（Comparison &amp; Applications）</a>｜內容重點：分析 H.265/HEVC 的編碼樹單元（CTU）架構，以及相較 H.264 約 50% 位元率節省與運算複雜度權衡。
+          <strong>Overview of the High Efficiency Video Coding (HEVC) Standard</strong> (Journal Paper | Consolidated) | Authors: Gary J. Sullivan, Jens-Rainer Ohm, Woo-Jin Han, &amp; Thomas Wiegand (IEEE TCSVT, Vol. 22, No. 12) | Year: 2012 | DOI/URL: <a href="https://doi.org/10.1109/TCSVT.2012.2221191" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/TCSVT.2012.2221191</a> | Related Sections: <a href="section-3.html">Section 3 (Video Compression Technologies)</a>, <a href="section-5.html">Sections 5 &amp; 6 (Comparison &amp; Applications)</a> | Key Focus: Analyzes H.265/HEVC Coding Tree Units (CTUs), ~50% bitrate savings over H.264, and encoding complexity trade-offs.
         </li>
         <li>
-          <strong>RFC 6716: Definition of the Opus Audio Codec</strong>（網際網路技術標準｜已合併）｜作者／組織：Jean-Marc Valin, Koen Vos, &amp; Timothy B. Terriberry / IETF｜年份：2012｜DOI／網址：<a href="https://doi.org/10.17487/RFC6716" target="_blank" rel="noopener noreferrer">https://doi.org/10.17487/RFC6716</a>（<a href="https://datatracker.ietf.org/doc/html/rfc6716" target="_blank" rel="noopener noreferrer">IETF Datatracker</a>）｜相關章節：<a href="section-4.html">Section 4（Audio Compression Technologies）</a>、<a href="section-5.html">Sections 5 &amp; 6（Comparison &amp; Applications）</a>｜內容重點：規範結合 SILK（語音線性預測）與 CELT（音樂 MDCT）的低延遲、免權利金音訊編碼標準。
+          <strong>RFC 6716: Definition of the Opus Audio Codec</strong> (Internet Technical Standard | Consolidated) | Authors/Organization: Jean-Marc Valin, Koen Vos, &amp; Timothy B. Terriberry / IETF | Year: 2012 | DOI/URL: <a href="https://doi.org/10.17487/RFC6716" target="_blank" rel="noopener noreferrer">https://doi.org/10.17487/RFC6716</a> (<a href="https://datatracker.ietf.org/doc/html/rfc6716" target="_blank" rel="noopener noreferrer">IETF Datatracker</a>) | Related Sections: <a href="section-4.html">Section 4 (Audio Compression Technologies)</a>, <a href="section-5.html">Sections 5 &amp; 6 (Comparison &amp; Applications)</a> | Key Focus: Defines the low-latency, royalty-free audio codec combining SILK (linear prediction for speech) and CELT (MDCT for music).
         </li>
         <li>
-          <strong>RFC 7874: WebRTC Audio Codec and Processing Requirements</strong>（網際網路技術標準）｜作者／組織：Jean-Marc Valin &amp; C. Bran / IETF｜年份：2016｜DOI／網址：<a href="https://datatracker.ietf.org/doc/html/rfc7874" target="_blank" rel="noopener noreferrer">https://datatracker.ietf.org/doc/html/rfc7874</a>｜相關章節：<a href="section-4.html">Section 4（Audio Compression Technologies）</a>｜內容重點：明定 WebRTC 即時瀏覽器語音與視訊通話強制採用 Opus 為標準互動音訊編碼器。
+          <strong>RFC 7874: WebRTC Audio Codec and Processing Requirements</strong> (Internet Technical Standard) | Authors/Organization: Jean-Marc Valin &amp; C. Bran / IETF | Year: 2016 | URL: <a href="https://datatracker.ietf.org/doc/html/rfc7874" target="_blank" rel="noopener noreferrer">https://datatracker.ietf.org/doc/html/rfc7874</a> | Related Section: <a href="section-4.html">Section 4 (Audio Compression Technologies)</a> | Key Focus: Mandates Opus as the standard interactive audio codec for real-time browser voice and video conferencing in WebRTC.
         </li>
         <li>
-          <strong>RFC 8216: HTTP Live Streaming (HLS)</strong>（網際網路資訊標準）｜作者／組織：Roger Pantos &amp; William May / IETF &amp; Apple Inc.｜年份：2017｜DOI／網址：<a href="https://doi.org/10.17487/RFC8216" target="_blank" rel="noopener noreferrer">https://doi.org/10.17487/RFC8216</a>｜相關章節：<a href="section-5.html">Sections 5 &amp; 6（Comparison &amp; Applications）</a>｜內容重點：定義適應性位元率串流（ABR）的 HTTP 媒體分段與播放清單動態切換機制。
+          <strong>RFC 8216: HTTP Live Streaming (HLS)</strong> (Informational Internet Standard) | Authors/Organization: Roger Pantos &amp; William May / IETF &amp; Apple Inc. | Year: 2017 | DOI/URL: <a href="https://doi.org/10.17487/RFC8216" target="_blank" rel="noopener noreferrer">https://doi.org/10.17487/RFC8216</a> | Related Sections: <a href="section-5.html">Sections 5 &amp; 6 (Comparison &amp; Applications)</a> | Key Focus: Defines HTTP media segmentation and dynamic manifest playlist switching for Adaptive Bitrate (ABR) streaming.
         </li>
         <li>
-          <strong>AV1 Bitstream &amp; Decoding Process Specification</strong>（開放技術標準｜已合併）｜作者／組織：Alliance for Open Media (AOMedia)｜年份：2018（持續維護）｜DOI／網址：<a href="https://aomediacodec.github.io/av1-spec/" target="_blank" rel="noopener noreferrer">https://aomediacodec.github.io/av1-spec/</a>｜相關章節：<a href="section-3.html">Section 3（Video Compression Technologies）</a>、<a href="section-5.html">Sections 5 &amp; 6（Comparison &amp; Applications）</a>｜內容重點：制定免權利金 AV1 視訊編碼標準、128×128 Superblock 區塊劃分與跨平台串流互通規範。
+          <strong>AV1 Bitstream &amp; Decoding Process Specification</strong> (Open Technical Standard | Consolidated) | Organization: Alliance for Open Media (AOMedia) | Year: 2018 (continuously maintained) | URL: <a href="https://aomediacodec.github.io/av1-spec/" target="_blank" rel="noopener noreferrer">https://aomediacodec.github.io/av1-spec/</a> | Related Sections: <a href="section-3.html">Section 3 (Video Compression Technologies)</a>, <a href="section-5.html">Sections 5 &amp; 6 (Comparison &amp; Applications)</a> | Key Focus: Specifies the royalty-free AV1 video coding standard, 128×128 Superblocks, and cross-platform streaming interoperability.
         </li>
         <li>
-          <strong>AV1 Image File Format (AVIF) Specification</strong>（開放技術標準）｜作者／組織：Alliance for Open Media (AOMedia)｜年份：持續維護｜DOI／網址：<a href="https://aomediacodec.github.io/av1-avif/" target="_blank" rel="noopener noreferrer">https://aomediacodec.github.io/av1-avif/</a>｜相關章節：<a href="section-2.html">Section 2（Image Compression Technologies）</a>｜內容重點：定義基於 AV1 幀內編碼的新世代靜態影像格式，支援高動態範圍（HDR）與 10/12-bit 色深。
+          <strong>AV1 Image File Format (AVIF) Specification</strong> (Open Technical Standard) | Organization: Alliance for Open Media (AOMedia) | Year: Continuously maintained | URL: <a href="https://aomediacodec.github.io/av1-avif/" target="_blank" rel="noopener noreferrer">https://aomediacodec.github.io/av1-avif/</a> | Related Section: <a href="section-2.html">Section 2 (Image Compression Technologies)</a> | Key Focus: Defines the next-generation still-image format built on AV1 intra-frame coding, supporting HDR and 10/12-bit color depth.
         </li>
         <li>
-          <strong>Recommendation ITU-T H.266: Versatile Video Coding (VVC)</strong>（國際技術標準）｜作者／組織：International Telecommunication Union (ITU-T)｜年份：2020（持續更新）｜DOI／網址：<a href="https://www.itu.int/rec/T-REC-H.266" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-H.266</a>｜相關章節：<a href="section-5.html">Sections 5 &amp; 6（Comparison &amp; Applications）</a>｜內容重點：制定面向 4K/8K 超高畫質、HDR 與 360 度沉浸式視訊的新一代視訊壓縮標準。
+          <strong>Recommendation ITU-T H.266: Versatile Video Coding (VVC)</strong> (International Technical Standard) | Organization: International Telecommunication Union (ITU-T) | Year: 2020 (subsequent editions) | URL: <a href="https://www.itu.int/rec/T-REC-H.266" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/T-REC-H.266</a> | Related Sections: <a href="section-5.html">Sections 5 &amp; 6 (Comparison &amp; Applications)</a> | Key Focus: Establishes the next-generation video compression standard targeting 4K/8K UHD, HDR, and 360-degree immersive video.
         </li>
         <li>
-          <strong>RFC 9639: Free Lossless Audio Codec (FLAC)</strong>（網際網路技術標準）｜作者／組織：M. van Beurden &amp; A. Weaver / IETF｜年份：2024｜DOI／網址：<a href="https://datatracker.ietf.org/doc/html/rfc9639" target="_blank" rel="noopener noreferrer">https://datatracker.ietf.org/doc/html/rfc9639</a>｜相關章節：<a href="section-4.html">Section 4（Audio Compression Technologies）</a>｜內容重點：制定 FLAC 無失真音訊的幀分割、線性預測編碼（LPC）與 Golomb-Rice 熵編碼規範。
+          <strong>RFC 9639: Free Lossless Audio Codec (FLAC)</strong> (Internet Technical Standard) | Authors/Organization: M. van Beurden &amp; A. Weaver / IETF | Year: 2024 | URL: <a href="https://datatracker.ietf.org/doc/html/rfc9639" target="_blank" rel="noopener noreferrer">https://datatracker.ietf.org/doc/html/rfc9639</a> | Related Section: <a href="section-4.html">Section 4 (Audio Compression Technologies)</a> | Key Focus: Specifies lossless PCM audio framing, Linear Predictive Coding (LPC), and Golomb-Rice entropy coding.
         </li>
       </ol>
 
-      <h2>教學與技術文件</h2>
+      <h2>Tutorials &amp; Technical Documentation</h2>
       <ol>
         <li>
-          <strong>Compression in HTTP</strong>（技術文件與教學）｜作者／組織：MDN Web Docs (Mozilla)｜年份：持續更新｜網址：<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Compression" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/HTTP/Compression</a>｜相關章節：<a href="section-1.html">Section 1（Compression Fundamentals）</a>｜內容重點：說明網頁伺服器與瀏覽器如何透過 HTTP 標頭協商 gzip 與 Brotli 無失真傳輸壓縮。
+          <strong>Compression in HTTP</strong> (Technical Documentation &amp; Tutorial) | Organization: MDN Web Docs (Mozilla) | Year: Continuously updated | URL: <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Compression" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/HTTP/Compression</a> | Related Section: <a href="section-1.html">Section 1 (Compression Fundamentals)</a> | Key Focus: Explains how web servers and browsers negotiate lossless gzip and Brotli transport compression via HTTP headers.
         </li>
         <li>
-          <strong>WebP: An Image Format for the Web (Documentation &amp; Compression Study)</strong>（官方技術文件與實證研究｜已合併）｜作者／組織：Google Developers｜年份：持續更新｜網址：<a href="https://developers.google.com/speed/webp" target="_blank" rel="noopener noreferrer">https://developers.google.com/speed/webp</a>｜相關章節：<a href="section-2.html">Section 2（Image Compression Technologies）</a>、<a href="section-5.html">Sections 5 &amp; 6（Comparison &amp; Applications）</a>｜內容重點：提供 WebP 預測區塊編碼技術說明，以及相較 JPEG 節省 25%–34%、相較 PNG 節省約 26% 檔案大小的實測基準。
+          <strong>WebP: An Image Format for the Web (Documentation &amp; Compression Study)</strong> (Official Technical Documentation &amp; Empirical Benchmark | Consolidated) | Organization: Google Developers | Year: Continuously updated | URL: <a href="https://developers.google.com/speed/webp" target="_blank" rel="noopener noreferrer">https://developers.google.com/speed/webp</a> | Related Sections: <a href="section-2.html">Section 2 (Image Compression Technologies)</a>, <a href="section-5.html">Sections 5 &amp; 6 (Comparison &amp; Applications)</a> | Key Focus: Details predictive block coding in WebP and empirical benchmarks showing 25%–34% smaller lossy files than JPEG and ~26% smaller lossless files than PNG.
         </li>
         <li>
-          <strong>FFmpeg H.264 Video Encoding Guide</strong>（官方技術指南）｜作者／組織：FFmpeg Community｜年份：持續更新｜網址：<a href="https://trac.ffmpeg.org/wiki/Encode/H.264" target="_blank" rel="noopener noreferrer">https://trac.ffmpeg.org/wiki/Encode/H.264</a>｜相關章節：<a href="section-3.html">Section 3（Video Compression Technologies）</a>｜內容重點：解析 CRF、CBR、VBR 位元率控制模式，以及編碼速度、壓縮效率與低延遲參數設定的實務權衡。
+          <strong>FFmpeg H.264 Video Encoding Guide</strong> (Official Technical Guide) | Organization: FFmpeg Community | Year: Continuously updated | URL: <a href="https://trac.ffmpeg.org/wiki/Encode/H.264" target="_blank" rel="noopener noreferrer">https://trac.ffmpeg.org/wiki/Encode/H.264</a> | Related Section: <a href="section-3.html">Section 3 (Video Compression Technologies)</a> | Key Focus: Explains CRF, CBR, and VBR rate-control modes alongside practical speed, compression efficiency, and low-latency tuning trade-offs.
         </li>
         <li>
-          <strong>Web Audio Codec Guide</strong>（技術文件與開發者指南）｜作者／組織：MDN Web Docs (Mozilla)｜年份：持續更新｜網址：<a href="https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Audio_codecs" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Audio_codecs</a>｜相關章節：<a href="section-4.html">Section 4（Audio Compression Technologies）</a>｜內容重點：比較 MP3、AAC、Opus 與 FLAC 在網頁與行動瀏覽器中的相容性、容器搭配與建議位元率。
+          <strong>Web Audio Codec Guide</strong> (Technical Documentation &amp; Developer Guide) | Organization: MDN Web Docs (Mozilla) | Year: Continuously updated | URL: <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Audio_codecs" target="_blank" rel="noopener noreferrer">https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Audio_codecs</a> | Related Section: <a href="section-4.html">Section 4 (Audio Compression Technologies)</a> | Key Focus: Compares browser compatibility, container pairings, and recommended bitrates for MP3, AAC, Opus, and FLAC.
         </li>
       </ol>
 
-      <h2>工具與案例</h2>
+      <h2>Tools &amp; Real-World Cases</h2>
       <ol>
         <li>
-          <strong>zlib Compression Library</strong>（開源函式庫與技術手冊）｜作者／組織：Jean-loup Gailly &amp; Mark Adler｜網址：<a href="https://zlib.net/" target="_blank" rel="noopener noreferrer">https://zlib.net/</a>｜相關章節：<a href="section-1.html">Section 1（Compression Fundamentals）</a>｜工具與案例說明：跨平台標準 DEFLATE 無失真壓縮函式庫，廣泛嵌入於作業系統、ZIP 封裝工具、HTTP gzip 網頁流量壓縮與 PNG 影像串流處理中。
+          <strong>zlib Compression Library</strong> (Open-Source Library &amp; Technical Manual) | Authors: Jean-loup Gailly &amp; Mark Adler | URL: <a href="https://zlib.net/" target="_blank" rel="noopener noreferrer">https://zlib.net/</a> | Related Section: <a href="section-1.html">Section 1 (Compression Fundamentals)</a> | Description: Cross-platform standard DEFLATE lossless compression library widely embedded in operating systems, ZIP archivers, HTTP gzip traffic compression, and PNG image streams.
         </li>
         <li>
-          <strong>Opus Interactive Audio Codec Project</strong>（開源參考實作與音質測試工具）｜作者／組織：Xiph.Org Foundation &amp; IETF Working Group｜網址：<a href="https://opus-codec.org/" target="_blank" rel="noopener noreferrer">https://opus-codec.org/</a>｜相關章節：<a href="section-4.html">Section 4（Audio Compression Technologies）</a>、<a href="section-5.html">Sections 5 &amp; 6（Comparison &amp; Applications）</a>｜工具與案例說明：提供標準 C 語言參考編解碼器與不同位元率下 Opus、MP3、HE-AAC 的盲測音質曲線，支援 WebRTC 即時視訊通話與低延遲語音應用。
+          <strong>Opus Interactive Audio Codec Project</strong> (Open-Source Reference Implementation &amp; Quality Benchmarks) | Organization: Xiph.Org Foundation &amp; IETF Working Group | URL: <a href="https://opus-codec.org/" target="_blank" rel="noopener noreferrer">https://opus-codec.org/</a> | Related Sections: <a href="section-4.html">Section 4 (Audio Compression Technologies)</a>, <a href="section-5.html">Sections 5 &amp; 6 (Comparison &amp; Applications)</a> | Description: Provides the reference C codec implementation and listening-test quality curves comparing Opus, MP3, and HE-AAC across bitrates for WebRTC conferencing and low-latency voice.
         </li>
         <li>
-          <strong>全組核心實務應用案例彙整（跨章節部署情境）</strong>｜相關章節：<a href="section-1.html">Section 1</a>、<a href="section-2.html">Section 2</a>、<a href="section-3.html">Section 3</a>、<a href="section-4.html">Section 4</a>、<a href="section-5.html">Sections 5 &amp; 6</a>｜案例說明：
+          <strong>Group-Wide Real-World Deployment Summary (Cross-Section Applications)</strong> | Related Sections: <a href="section-1.html">Section 1</a>, <a href="section-2.html">Section 2</a>, <a href="section-3.html">Section 3</a>, <a href="section-4.html">Section 4</a>, <a href="section-5.html">Sections 5 &amp; 6</a> | Case Summary:
           <ul>
-            <li><strong>網頁傳輸與圖檔最佳化（HTTP gzip / WebP / AVIF）：</strong>伺服器透過 DEFLATE 壓縮 HTML/CSS/JSON 文本，並搭配 HTML <code>&lt;picture&gt;</code> 標籤優先提供 WebP 與 AVIF 圖檔、以 JPEG/PNG 作為相容備援，大幅降低行動網路頻寬負載。</li>
-            <li><strong>4K 超高畫質與適應性串流（HEVC / AV1 + HLS / MPEG-DASH）：</strong>串流平台將影片轉碼為多解析度位元率階梯（Bitrate Ladder）並切分為 2–6 秒 HTTP 片段，依據裝置硬體解碼能力與即時網速動態切換 H.264、HEVC 或 AV1 串流。</li>
-            <li><strong>即時通訊與無損母帶典藏（WebRTC Opus / FLAC）：</strong>瀏覽器視訊會議採用無 B 幀低延遲配置（H.264 Constrained Baseline 搭配 Opus 動態位元率調適）；音樂串流平台與母帶庫則採用 FLAC 減少約 40%–50% 容量並保留位元級精確音質。</li>
+            <li><strong>Web Traffic &amp; Image Optimization (HTTP gzip / WebP / AVIF):</strong> Servers compress HTML, CSS, and JSON responses with lossless DEFLATE and serve WebP or AVIF images via HTML <code>&lt;picture&gt;</code> fallback chains (with JPEG/PNG fallbacks) to reduce mobile bandwidth usage.</li>
+            <li><strong>4K UHD &amp; Adaptive Bitrate Streaming (HEVC / AV1 + HLS / MPEG-DASH):</strong> Streaming platforms transcode video into multi-resolution bitrate ladders split into 2–6 second HTTP segments, dynamically switching among H.264, HEVC, and AV1 based on network throughput and hardware decoders.</li>
+            <li><strong>Real-Time Communication &amp; Lossless Archiving (WebRTC Opus / FLAC):</strong> Browser conferencing uses low-delay profiles without B-frames (H.264 Constrained Baseline paired with adaptive Opus), while lossless music services and master archives use FLAC to cut file size by ~40%–50% with bit-exact fidelity.</li>
           </ul>
         </li>
       </ol>
