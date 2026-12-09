@@ -1,88 +1,171 @@
-STUDENT SECTION 4
-Audio Compression Technologies
-How digital audio is compressed for efficient storage, transmission, streaming, and communication.
-Student name: [Enter your name]   Student ID: [Enter your ID]
-1. Introduction
-Audio compression is a technology that reduces the amount of data needed to represent digital sound. It makes audio files easier to store and transmit, and helps online services deliver sound efficiently. Digital audio contains many samples that describe changes in sound over time. Compression uses coding techniques to represent this information with fewer bits.
-There are two main approaches. Lossy compression removes or simplifies some information to achieve smaller files. Lossless compression reduces the file size while allowing the original digital audio data to be reconstructed exactly after decoding. The best choice dependson the purpose, such as music streaming, voice calls, or audio archiving.
-2. Basic Principles
-Sampling and quantization
-Sampling measures an analogue sound wave at regular time intervals. The sampling rate describes how many samples are taken per second. Quantization assigns each sample a digital value; bit depth describes how many bits are used to represent each sample.
-Perceptual coding
-Many lossy codecs use a model of human hearing. They allocate bits according to which sound details are more or less noticeable to listeners. This can reduce the data rate while aiming to preserve acceptable perceived quality. The removed information cannot be restored exactly.
-Bitrate
-Bitrate is the amount of encoded data used per second, commonly expressed in kilobits per second (kb/s). At a given encoding method, a higher bitrate often allows more audio information to be retained, but it also increases file size. Bitrate alone does not determine quality: codec, encoder settings, and the audio content also matter.
-3. Audio Encoding and Decoding Workflow
-The diagram below is a simplified learning model. Actual codec designs have different internal steps.
-Sound source
-Analogue audio
-→
-Digitization
-Sampling & quantization
-→
-Audio encoder
-Codec processing
-→
-Compressed bitstream
-Store or transmit
-→
-Decoder
-Reconstruct audio
-→
-Playback
-Digital audio output
-Lossy examples: MP3, AAC, and Opus. Lossless example: FLAC.
-4. Common Audio Compression Technologies
-MP3
-MPEG-1 Audio Layer III is a lossy audio format. It uses perceptual audio coding to reduce information that is less noticeable to human hearing. Its long history and broad device support helped it become widely used for digital music.
-AAC
-Advanced Audio Coding is a family of lossy audio coding standards in the MPEG specifications. It was designed as a successor to MP3 in many applications and is used in a range of digital media and streaming systems.
-Opus
-Opus is an open audio codec standardized by the IETF. It is designed for interactive audio applications and supports both speech and music. Its low-delay design makes it useful for real-time internet communication.
-FLAC
-Free Lossless Audio Codec compresses audio without losing the original decoded audio data. It is useful when exact audio preservation is important, such as personal music libraries and audio archiving.
-5. Initial Technology Summary
-Codec
-Compression type
-Common purpose / characteristic
-MP3
-Lossy
-Widely compatible digital music files
-AAC
-Lossy
-Digital media and streaming applications
-Opus
-Lossy
-Interactive speech, calls, and real-time audio
-FLAC
-Lossless
-Audio storage where exact reconstruction is required
-This is a qualitative overview, not a benchmark. File size and sound quality depend on bitrate, encoder implementation, settings, and source material.
-6. Curated Learning Resources
-Each resource below is linked to a technical topic that supports this page. Check the page and its current details before final submission.
-1. RFC 6716 — Definition of the Opus Audio Codec
-Organization: Internet Engineering Task Force (IETF), 2012. Type: Technical standard.
-https://www.rfc-editor.org/rfc/rfc6716
-Supports: Opus codec design and technical operation. Why read it: It is the primary specification for understanding how Opus is defined.
-2. RFC 9639 — Free Lossless Audio Codec (FLAC)
-Organization: Internet Engineering Task Force (IETF), 2024. Type: Technical standard.
-https://www.rfc-editor.org/rfc/rfc9639
-Supports: FLAC lossless coding and bitstream format. Why read it: It provides an authoritative description of how FLAC represents audio without loss.
-3. MPEG — Standards
-Organization: Moving Picture Experts Group (MPEG). Type: Standards information.
-https://www.mpeg.org/
-Supports: Background on MPEG standards, including audio coding standards such as AAC and MPEG audio. Why read it: It helps place AAC and MP3 within the wider family of multimedia standards. Find the relevant standard details on the site before citing a specific version.
-4. Library of Congress — Sustainability of Digital Formats
-Organization: Library of Congress. Type: Digital format preservation reference.
-https://www.loc.gov/preservation/digital/formats/
-Supports: Digital audio formats and preservation considerations. Why read it: It provides a preservation perspective for discussing format choice and long-term access.
-5. MDN — Media container formats (file types)
-Organization: Mozilla Developer Network. Type: Web technology documentation.
-https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers
-Supports: Understanding media formats and how audio is handled in web environments. Why read it: It helps connect audio formats with practical browser-based multimedia use.
-7. Learning Reflection — Draft
-While learning about audio compression, I found that different codecs are designed for different needs. Lossy formats such as MP3, AAC, and Opus reduce data for efficient storage or transmission, while FLAC preserves the original decoded audio. I also learned that bitrate is important, but it should not be used as the only measure of audio quality. Codec design and encoding settings also affect the result. This topic helped me understand why audio compression is essential to modern multimedia communication.
-Limitation / misconception: A higher bitrate does not automatically mean that every codec will sound better in every situation.
-8. AI and Source Use
-Draft statement — edit this to accurately describe your own process: Generative AI was used to help organize the outline and improve the clarity of the initial explanations. Technical claims and references should be checked against the linked standards and documentation. The final wording and understanding were reviewed by the student.
-Audio Compression Technologies · Student Section 4
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    body {background-color: #f6f9fb}
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.2px Arial; color: #172a9f; -webkit-text-stroke: #172a9f}
+    p.p3 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #d3e4fe; -webkit-text-stroke: #d3e4fe}
+    p.p5 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #181e2a; -webkit-text-stroke: #181e2a}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Arial; color: #172877; -webkit-text-stroke: #172877}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 10.0px Arial; color: #172877; -webkit-text-stroke: #172877; background-color: #ebf3ff}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 18.0px Arial; color: #1d48e6; -webkit-text-stroke: #1d48e6}
+    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Arial; color: #121a42; -webkit-text-stroke: #121a42}
+    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Arial; color: #181e2a; -webkit-text-stroke: #181e2a}
+    p.p12 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #526078; -webkit-text-stroke: #526078}
+    p.p13 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf}
+    p.p14 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Arial; color: #526078; -webkit-text-stroke: #526078}
+    span.s1 {font-kerning: none; background-color: #d3e4fe}
+    span.s2 {font-kerning: none}
+    span.s3 {font-kerning: none; background-color: #ffffff}
+    span.s4 {font-kerning: none; background-color: #ebf3ff}
+    span.s5 {text-decoration: underline ; font-kerning: none; background-color: #ffffff}
+    span.s6 {text-decoration: underline ; font-kerning: none}
+    table.t1 {margin: 14.0px 0.0px 14.0px 0.0px; border-collapse: collapse}
+    td.td1 {width: 86.8px; background-color: #ebf3ff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #d3ddec #d3ddec #d3ddec #d3ddec; padding: 11.0px 11.0px 11.0px 11.0px}
+    td.td2 {width: 185.6px; background-color: #ebf3ff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #d3ddec #d3ddec #d3ddec #d3ddec; padding: 11.0px 11.0px 11.0px 11.0px}
+    td.td3 {width: 440.6px; background-color: #ebf3ff; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #d3ddec #d3ddec #d3ddec #d3ddec; padding: 11.0px 11.0px 11.0px 11.0px}
+    td.td4 {width: 86.8px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #d3ddec #d3ddec #d3ddec #d3ddec; padding: 11.0px 11.0px 11.0px 11.0px}
+    td.td5 {width: 185.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #d3ddec #d3ddec #d3ddec #d3ddec; padding: 11.0px 11.0px 11.0px 11.0px}
+    td.td6 {width: 440.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #d3ddec #d3ddec #d3ddec #d3ddec; padding: 11.0px 11.0px 11.0px 11.0px}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1"><b>STUDENT SECTION 4</b><b></b></span></p>
+<h1 style="margin: 0.0px 0.0px 12.0px 0.0px; font: 27.6px Arial; color: #ffffff; -webkit-text-stroke: #ffffff"><span class="s2"><b>Audio Compression Technologies</b></span></h1>
+<p class="p3"><span class="s2">How digital audio is compressed for efficient storage, transmission, streaming, and communication.</span></p>
+<p class="p3"><span class="s2"><b>Student name:</b> [Enter your name]   <b>Student ID:</b> [Enter your ID]</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>1. Introduction</b><b></b></span></h2>
+<p class="p5"><span class="s3">Audio compression is a technology that reduces the amount of data needed to represent digital sound. It makes audio files easier to store and transmit, and helps online services deliver sound efficiently. Digital audio contains many samples that describe changes in sound over time. Compression uses coding techniques to represent this information with fewer bits.</span></p>
+<p class="p5"><span class="s3">There are two main approaches. <b>Lossy compression</b> removes or simplifies some information to achieve smaller files. <b>Lossless compression</b> reduces the file size while allowing the original digital audio data to be reconstructed exactly after decoding. The best choice dependson the purpose, such as music streaming, voice calls, or audio archiving.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>2. Basic Principles</b><b></b></span></h2>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>Sampling and quantization</b><b></b></span></h3>
+<p class="p5"><span class="s3">Sampling measures an analogue sound wave at regular time intervals. The sampling rate describes how many samples are taken per second. Quantization assigns each sample a digital value; bit depth describes how many bits are used to represent each sample.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>Perceptual coding</b><b></b></span></h3>
+<p class="p5"><span class="s3">Many lossy codecs use a model of human hearing. They allocate bits according to which sound details are more or less noticeable to listeners. This can reduce the data rate while aiming to preserve acceptable perceived quality. The removed information cannot be restored exactly.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>Bitrate</b><b></b></span></h3>
+<p class="p5"><span class="s3">Bitrate is the amount of encoded data used per second, commonly expressed in kilobits per second (kb/s). At a given encoding method, a higher bitrate often allows more audio information to be retained, but it also increases file size. Bitrate alone does not determine quality: codec, encoder settings, and the audio content also matter.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>3. Audio Encoding and Decoding Workflow</b><b></b></span></h2>
+<p class="p5"><span class="s3">The diagram below is a simplified learning model. Actual codec designs have different internal steps.</span></p>
+<p class="p7"><span class="s4"><b>Sound source</b><b></b></span></p>
+<p class="p8"><span class="s2"><b>Analogue audio</b><b></b></span></p>
+<p class="p9"><span class="s3"><b>→</b><b></b></span></p>
+<p class="p7"><span class="s4"><b>Digitization</b><b></b></span></p>
+<p class="p8"><span class="s2"><b>Sampling &amp; quantization</b><b></b></span></p>
+<p class="p9"><span class="s3"><b>→</b><b></b></span></p>
+<p class="p7"><span class="s4"><b>Audio encoder</b><b></b></span></p>
+<p class="p8"><span class="s2"><b>Codec processing</b><b></b></span></p>
+<p class="p9"><span class="s3"><b>→</b><b></b></span></p>
+<p class="p7"><span class="s4"><b>Compressed bitstream</b><b></b></span></p>
+<p class="p8"><span class="s2"><b>Store or transmit</b><b></b></span></p>
+<p class="p9"><span class="s3"><b>→</b><b></b></span></p>
+<p class="p7"><span class="s4"><b>Decoder</b><b></b></span></p>
+<p class="p8"><span class="s2"><b>Reconstruct audio</b><b></b></span></p>
+<p class="p9"><span class="s3"><b>→</b><b></b></span></p>
+<p class="p7"><span class="s4"><b>Playback</b><b></b></span></p>
+<p class="p8"><span class="s2"><b>Digital audio output</b><b></b></span></p>
+<p class="p5"><span class="s3"><b>Lossy examples:</b> MP3, AAC, and Opus. <b>Lossless example:</b> FLAC.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>4. Common Audio Compression Technologies</b><b></b></span></h2>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>MP3</b><b></b></span></h3>
+<p class="p5"><span class="s3">MPEG-1 Audio Layer III is a lossy audio format. It uses perceptual audio coding to reduce information that is less noticeable to human hearing. Its long history and broad device support helped it become widely used for digital music.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>AAC</b><b></b></span></h3>
+<p class="p5"><span class="s3">Advanced Audio Coding is a family of lossy audio coding standards in the MPEG specifications. It was designed as a successor to MP3 in many applications and is used in a range of digital media and streaming systems.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>Opus</b><b></b></span></h3>
+<p class="p5"><span class="s3">Opus is an open audio codec standardized by the IETF. It is designed for interactive audio applications and supports both speech and music. Its low-delay design makes it useful for real-time internet communication.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>FLAC</b><b></b></span></h3>
+<p class="p5"><span class="s3">Free Lossless Audio Codec compresses audio without losing the original decoded audio data. It is useful when exact audio preservation is important, such as personal music libraries and audio archiving.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>5. Initial Technology Summary</b><b></b></span></h2>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p10"><span class="s3"><b>Codec</b><b></b></span></p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p10"><span class="s3"><b>Compression type</b><b></b></span></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p10"><span class="s3"><b>Common purpose / characteristic</b><b></b></span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td4">
+        <p class="p11"><span class="s3">MP3</span></p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p11"><span class="s3">Lossy</span></p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p11"><span class="s3">Widely compatible digital music files</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td4">
+        <p class="p11"><span class="s3">AAC</span></p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p11"><span class="s3">Lossy</span></p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p11"><span class="s3">Digital media and streaming applications</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td4">
+        <p class="p11"><span class="s3">Opus</span></p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p11"><span class="s3">Lossy</span></p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p11"><span class="s3">Interactive speech, calls, and real-time audio</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td4">
+        <p class="p11"><span class="s3">FLAC</span></p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p11"><span class="s3">Lossless</span></p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p11"><span class="s3">Audio storage where exact reconstruction is required</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p12"><span class="s3">This is a qualitative overview, not a benchmark. File size and sound quality depend on bitrate, encoder implementation, settings, and source material.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>6. Curated Learning Resources</b><b></b></span></h2>
+<p class="p5"><span class="s3">Each resource below is linked to a technical topic that supports this page. Check the page and its current details before final submission.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>1. RFC 6716 — Definition of the Opus Audio Codec</b><b></b></span></h3>
+<p class="p5"><span class="s3"><b>Organization:</b> Internet Engineering Task Force (IETF), 2012. <b>Type:</b> Technical standard.</span></p>
+<p class="p13"><span class="s5"><a href="https://www.rfc-editor.org/rfc/rfc6716">https://www.rfc-editor.org/rfc/rfc6716<span class="s6"></span></a></span></p>
+<p class="p5"><span class="s3"><b>Supports:</b> Opus codec design and technical operation. <b>Why read it:</b> It is the primary specification for understanding how Opus is defined.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>2. RFC 9639 — Free Lossless Audio Codec (FLAC)</b><b></b></span></h3>
+<p class="p5"><span class="s3"><b>Organization:</b> Internet Engineering Task Force (IETF), 2024. <b>Type:</b> Technical standard.</span></p>
+<p class="p13"><span class="s5"><a href="https://www.rfc-editor.org/rfc/rfc9639">https://www.rfc-editor.org/rfc/rfc9639<span class="s6"></span></a></span></p>
+<p class="p5"><span class="s3"><b>Supports:</b> FLAC lossless coding and bitstream format. <b>Why read it:</b> It provides an authoritative description of how FLAC represents audio without loss.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>3. MPEG — Standards</b><b></b></span></h3>
+<p class="p5"><span class="s3"><b>Organization:</b> Moving Picture Experts Group (MPEG). <b>Type:</b> Standards information.</span></p>
+<p class="p13"><span class="s5"><a href="https://www.mpeg.org/">https://www.mpeg.org/<span class="s6"></span></a></span></p>
+<p class="p5"><span class="s3"><b>Supports:</b> Background on MPEG standards, including audio coding standards such as AAC and MPEG audio. <b>Why read it:</b> It helps place AAC and MP3 within the wider family of multimedia standards. Find the relevant standard details on the site before citing a specific version.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>4. Library of Congress — Sustainability of Digital Formats</b><b></b></span></h3>
+<p class="p5"><span class="s3"><b>Organization:</b> Library of Congress. <b>Type:</b> Digital format preservation reference.</span></p>
+<p class="p13"><span class="s5"><a href="https://www.loc.gov/preservation/digital/formats/">https://www.loc.gov/preservation/digital/formats/<span class="s6"></span></a></span></p>
+<p class="p5"><span class="s3"><b>Supports:</b> Digital audio formats and preservation considerations. <b>Why read it:</b> It provides a preservation perspective for discussing format choice and long-term access.</span></p>
+<h3 style="margin: 0.0px 0.0px 5.0px 0.0px; font: 14.0px Arial; color: #1634cf; -webkit-text-stroke: #1634cf"><span class="s3"><b>5. MDN — Media container formats (file types)</b><b></b></span></h3>
+<p class="p5"><span class="s3"><b>Organization:</b> Mozilla Developer Network. <b>Type:</b> Web technology documentation.</span></p>
+<p class="p13"><span class="s5"><a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers">https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers<span class="s6"></span></a></span></p>
+<p class="p5"><span class="s3"><b>Supports:</b> Understanding media formats and how audio is handled in web environments. <b>Why read it:</b> It helps connect audio formats with practical browser-based multimedia use.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>7. Learning Reflection — Draft</b><b></b></span></h2>
+<p class="p5"><span class="s3">While learning about audio compression, I found that different codecs are designed for different needs. Lossy formats such as MP3, AAC, and Opus reduce data for efficient storage or transmission, while FLAC preserves the original decoded audio. I also learned that bitrate is important, but it should not be used as the only measure of audio quality. Codec design and encoding settings also affect the result. This topic helped me understand why audio compression is essential to modern multimedia communication.</span></p>
+<p class="p5"><span class="s3"><b>Limitation / misconception:</b> A higher bitrate does not automatically mean that every codec will sound better in every situation.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Arial; color: #121a42; -webkit-text-stroke: #121a42"><span class="s3"><b>8. AI and Source Use</b><b></b></span></h2>
+<p class="p5"><span class="s3"><i>Draft statement — edit this to accurately describe your own process:</i> Generative AI was used to help organize the outline and improve the clarity of the initial explanations. Technical claims and references should be checked against the linked standards and documentation. The final wording and understanding were reviewed by the student.</span></p>
+<p class="p14"><span class="s2">Audio Compression Technologies · Student Section 4</span></p>
+</body>
+</html>
