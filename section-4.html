@@ -1,1 +1,88 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 4 章｜章節名稱待填｜多媒體學習站</title><link rel="stylesheet" href="style.css"></head><body><header><p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p><h1>第 4 章｜章節名稱待填</h1><nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav></header><main><section class="notice">這是填寫提示，請以自己的內容取代，並刪除未使用的提示。每頁需各自完成所有要求。</section><section><h2>章節主題與負責人</h2><p>章節名稱：待填｜姓名：待填｜學號：待填</p><h2>核心概念</h2><p>待填：用自己的話說明技術原理、重要概念及適用情境。</p><h2>自製概念圖</h2><p>待填：插入自製圖與圖說，註明使用的素材來源。例：&lt;img src="images/diagram.png" alt="圖的文字說明"&gt;</p><h2>比較或結構化摘要</h2><table><tr><th>比較項目</th><th>方法 A</th><th>方法 B</th></tr><tr><td>待填</td><td>待填</td><td>待填</td></tr></table><p>表格資料來源：待填。</p><h2>實際應用</h2><ol><li>案例一：待填；來源與支持的主張：待填。</li><li>案例二：待填；來源與支持的主張：待填。</li></ol></section><section><h2>延伸閱讀：至少五項附註資源</h2><p>每項須附完整標題、作者／組織、類型、年份（如有）、有效 DOI／網址、支持概念和閱讀理由。至少一項須為權威技術資料。</p><ol><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li></ol></section><section><h2>與其他章節的關係</h2><ul><li><a href="section-1.html">第 1 章</a>：待填兩者之間的具體概念關係。</li><li><a href="section-2.html">第 2 章</a>：待填兩者之間的具體概念關係。</li></ul><h2>學習反思</h2><p>待填：約 100–150 字；包含主要心得、一項限制或常見誤解、以及一項已查證的主張及其來源。</p><h2>AI and Source Use</h2><p>待填：使用的 AI 工具與用途；若未使用也請註明，並說明如何查證資料。</p></section></main><footer>期末專題學習網站範本 · 請以各組內容取代所有提示文字</footer></body></html>
+STUDENT SECTION 4
+Audio Compression Technologies
+How digital audio is compressed for efficient storage, transmission, streaming, and communication.
+Student name: [Enter your name]   Student ID: [Enter your ID]
+1. Introduction
+Audio compression is a technology that reduces the amount of data needed to represent digital sound. It makes audio files easier to store and transmit, and helps online services deliver sound efficiently. Digital audio contains many samples that describe changes in sound over time. Compression uses coding techniques to represent this information with fewer bits.
+There are two main approaches. Lossy compression removes or simplifies some information to achieve smaller files. Lossless compression reduces the file size while allowing the original digital audio data to be reconstructed exactly after decoding. The best choice dependson the purpose, such as music streaming, voice calls, or audio archiving.
+2. Basic Principles
+Sampling and quantization
+Sampling measures an analogue sound wave at regular time intervals. The sampling rate describes how many samples are taken per second. Quantization assigns each sample a digital value; bit depth describes how many bits are used to represent each sample.
+Perceptual coding
+Many lossy codecs use a model of human hearing. They allocate bits according to which sound details are more or less noticeable to listeners. This can reduce the data rate while aiming to preserve acceptable perceived quality. The removed information cannot be restored exactly.
+Bitrate
+Bitrate is the amount of encoded data used per second, commonly expressed in kilobits per second (kb/s). At a given encoding method, a higher bitrate often allows more audio information to be retained, but it also increases file size. Bitrate alone does not determine quality: codec, encoder settings, and the audio content also matter.
+3. Audio Encoding and Decoding Workflow
+The diagram below is a simplified learning model. Actual codec designs have different internal steps.
+Sound source
+Analogue audio
+→
+Digitization
+Sampling & quantization
+→
+Audio encoder
+Codec processing
+→
+Compressed bitstream
+Store or transmit
+→
+Decoder
+Reconstruct audio
+→
+Playback
+Digital audio output
+Lossy examples: MP3, AAC, and Opus. Lossless example: FLAC.
+4. Common Audio Compression Technologies
+MP3
+MPEG-1 Audio Layer III is a lossy audio format. It uses perceptual audio coding to reduce information that is less noticeable to human hearing. Its long history and broad device support helped it become widely used for digital music.
+AAC
+Advanced Audio Coding is a family of lossy audio coding standards in the MPEG specifications. It was designed as a successor to MP3 in many applications and is used in a range of digital media and streaming systems.
+Opus
+Opus is an open audio codec standardized by the IETF. It is designed for interactive audio applications and supports both speech and music. Its low-delay design makes it useful for real-time internet communication.
+FLAC
+Free Lossless Audio Codec compresses audio without losing the original decoded audio data. It is useful when exact audio preservation is important, such as personal music libraries and audio archiving.
+5. Initial Technology Summary
+Codec
+Compression type
+Common purpose / characteristic
+MP3
+Lossy
+Widely compatible digital music files
+AAC
+Lossy
+Digital media and streaming applications
+Opus
+Lossy
+Interactive speech, calls, and real-time audio
+FLAC
+Lossless
+Audio storage where exact reconstruction is required
+This is a qualitative overview, not a benchmark. File size and sound quality depend on bitrate, encoder implementation, settings, and source material.
+6. Curated Learning Resources
+Each resource below is linked to a technical topic that supports this page. Check the page and its current details before final submission.
+1. RFC 6716 — Definition of the Opus Audio Codec
+Organization: Internet Engineering Task Force (IETF), 2012. Type: Technical standard.
+https://www.rfc-editor.org/rfc/rfc6716
+Supports: Opus codec design and technical operation. Why read it: It is the primary specification for understanding how Opus is defined.
+2. RFC 9639 — Free Lossless Audio Codec (FLAC)
+Organization: Internet Engineering Task Force (IETF), 2024. Type: Technical standard.
+https://www.rfc-editor.org/rfc/rfc9639
+Supports: FLAC lossless coding and bitstream format. Why read it: It provides an authoritative description of how FLAC represents audio without loss.
+3. MPEG — Standards
+Organization: Moving Picture Experts Group (MPEG). Type: Standards information.
+https://www.mpeg.org/
+Supports: Background on MPEG standards, including audio coding standards such as AAC and MPEG audio. Why read it: It helps place AAC and MP3 within the wider family of multimedia standards. Find the relevant standard details on the site before citing a specific version.
+4. Library of Congress — Sustainability of Digital Formats
+Organization: Library of Congress. Type: Digital format preservation reference.
+https://www.loc.gov/preservation/digital/formats/
+Supports: Digital audio formats and preservation considerations. Why read it: It provides a preservation perspective for discussing format choice and long-term access.
+5. MDN — Media container formats (file types)
+Organization: Mozilla Developer Network. Type: Web technology documentation.
+https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Containers
+Supports: Understanding media formats and how audio is handled in web environments. Why read it: It helps connect audio formats with practical browser-based multimedia use.
+7. Learning Reflection — Draft
+While learning about audio compression, I found that different codecs are designed for different needs. Lossy formats such as MP3, AAC, and Opus reduce data for efficient storage or transmission, while FLAC preserves the original decoded audio. I also learned that bitrate is important, but it should not be used as the only measure of audio quality. Codec design and encoding settings also affect the result. This topic helped me understand why audio compression is essential to modern multimedia communication.
+Limitation / misconception: A higher bitrate does not automatically mean that every codec will sound better in every situation.
+8. AI and Source Use
+Draft statement — edit this to accurately describe your own process: Generative AI was used to help organize the outline and improve the clarity of the initial explanations. Technical claims and references should be checked against the linked standards and documentation. The final wording and understanding were reviewed by the student.
+Audio Compression Technologies · Student Section 4
